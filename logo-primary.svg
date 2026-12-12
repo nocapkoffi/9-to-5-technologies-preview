@@ -5,6 +5,6 @@
   <path d="M190 194 L310 74 M246 74 H310 V138" fill="none" stroke="#2563EB" stroke-width="24" stroke-linecap="square" stroke-linejoin="miter"/>
   <text x="300" y="204" font-size="190" font-weight="800" letter-spacing="-15" fill="#06B6D4">5</text>
   <path d="M455 55 V245" stroke="#D7E2F0" stroke-width="4"/>
-  <text x="505" y="139" font-size="72" font-weight="700" fill="#0B1F4D">9↗5 Technologies</text>
+  <text x="505" y="139" font-size="72" font-weight="700" fill="#0B1F4D">9 to 5 Technologies</text>
   <text x="510" y="202" font-size="35" font-weight="500" letter-spacing="1" fill="#334155">Build<tspan fill="#06B6D4">.</tspan> Integrate<tspan fill="#06B6D4">.</tspan> Grow<tspan fill="#06B6D4">.</tspan></text>
 </g></svg>

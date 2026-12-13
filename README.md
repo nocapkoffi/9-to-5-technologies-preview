@@ -41,3 +41,9 @@ The homepage now includes an expandable FAQ section using native HTML details/su
 
 ## Brand identity update
 The site now uses the approved minimal `9↗5 Technologies` identity and the tagline “Build. Integrate. Grow.” Brand assets are included as SVG files: `logo-primary.svg`, `logo-dark-background.svg`, `logo-monochrome.svg`, and `favicon.svg`. The approved palette is navy `#0B1F4D`, blue `#2563EB`, cyan `#06B6D4`, pale blue `#EAF4FF`, and white `#FFFFFF`. Headings use Poppins and body copy uses Inter.
+
+
+### Latest responsive polish
+- Uses the supplied full 9 to 5 Technologies logo in the header and footer.
+- Mobile hero service tiles use a spaced two-column layout to prevent Web Solutions and Google Business cards from touching.
+- Arrow icons use consistent inline SVG sizing/strokes for more reliable iOS rendering.

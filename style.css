@@ -231,3 +231,160 @@ footer { gap: 24px; }
   .hero-visual .floating-card b{font-size:12px}
   .hero-visual .floating-card small{font-size:9px}
 }
+
+
+/* Mobile orbital ecosystem: retain the desktop illustration on phones. */
+@media (max-width: 760px) {
+  .hero-visual {
+    position: relative;
+    display: block !important;
+    width: 100%;
+    height: 370px !important;
+    min-height: 370px !important;
+    margin: 30px auto 18px !important;
+    padding: 0 !important;
+    transform: none !important;
+    overflow: visible;
+  }
+
+  .hero-visual .glow {
+    display: block !important;
+    position: absolute;
+    width: min(88vw, 350px);
+    height: min(88vw, 350px);
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .hero-visual .orbit {
+    display: block !important;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  .hero-visual .orbit-one {
+    width: min(88vw, 350px);
+    height: min(88vw, 350px);
+  }
+
+  .hero-visual .orbit-two {
+    width: min(61vw, 245px);
+    height: min(61vw, 245px);
+  }
+
+  .hero-visual .core {
+    display: grid !important;
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 116px;
+    height: 116px;
+    border-radius: 30px;
+    padding: 10px;
+  }
+
+  .hero-visual .core-icon {
+    font-size: 27px;
+  }
+
+  .hero-visual .floating-card {
+    position: absolute !important;
+    width: min(44%, 174px) !important;
+    min-width: 0 !important;
+    min-height: 108px !important;
+    height: auto;
+    padding: 12px 12px !important;
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 16px;
+    box-shadow: 0 10px 28px rgba(18,55,110,.10);
+    z-index: 3;
+  }
+
+  .hero-visual .card-web {
+    left: 0 !important;
+    right: auto !important;
+    top: 8px !important;
+    bottom: auto !important;
+  }
+
+  .hero-visual .card-pay {
+    right: 0 !important;
+    left: auto !important;
+    top: 0 !important;
+    bottom: auto !important;
+  }
+
+  .hero-visual .card-google {
+    left: 3% !important;
+    right: auto !important;
+    top: auto !important;
+    bottom: 8px !important;
+  }
+
+  .hero-visual .card-sms {
+    right: 0 !important;
+    left: auto !important;
+    top: auto !important;
+    bottom: 0 !important;
+  }
+
+  .hero-visual .floating-card .icon {
+    width: 29px;
+    height: 29px;
+    flex: 0 0 29px;
+    margin-bottom: 7px;
+    font-size: 14px;
+  }
+
+  .hero-visual .floating-card b {
+    margin-top: 0;
+    font-size: 11.5px;
+    line-height: 1.3;
+  }
+
+  .hero-visual .floating-card small {
+    margin-top: 4px;
+    font-size: 9px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .hero-visual::after {
+    display: block !important;
+    bottom: -13px;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero-visual {
+    height: 350px !important;
+    min-height: 350px !important;
+  }
+
+  .hero-visual .floating-card {
+    width: 45% !important;
+    min-height: 104px !important;
+    padding: 10px 9px !important;
+  }
+
+  .hero-visual .floating-card b {
+    font-size: 10.5px;
+  }
+
+  .hero-visual .floating-card small {
+    font-size: 8.5px;
+  }
+
+  .hero-visual .core {
+    width: 106px;
+    height: 106px;
+  }
+}

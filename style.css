@@ -194,3 +194,9 @@ footer { gap: 24px; }
 .footer-logo{width:190px;max-width:42vw;height:auto;display:block}
 .footer-tagline{font-size:11px;color:#52627d;white-space:nowrap}
 @media(max-width:760px){.brand-logo{width:165px;max-height:42px}.footer-brand{flex-wrap:wrap}.footer-logo{width:175px}}
+
+/* Cross-platform vector arrows: avoid Unicode arrow glyph substitution on iOS. */
+.ui-arrow{display:inline-block;width:1.05em;height:1.05em;vertical-align:-.16em;flex:0 0 auto;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.ui-arrow-up-right{width:.95em;height:.95em}
+.btn .ui-arrow{margin-left:.12em}
+.demo-open .ui-arrow{margin-left:.18em}
